@@ -1,38 +1,36 @@
-
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-| Version | Status |
-| ------- | ------ |
-| 1.0.x | Initial development |
+| Version | Supported |
+| --- | --- |
+| 1.1.x | Yes |
+| 1.0.x | Security fixes may be provided in a newer release; upgrading is recommended |
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-If you discover a security vulnerability in WP Smart Form Protection, please report it responsibly.
+Please report suspected vulnerabilities privately through GitHub's private vulnerability reporting feature if it is enabled for this repository. Do not open a public issue containing exploit details, credentials, private site information, or other sensitive data.
 
-Use GitHub's private vulnerability reporting feature if it is enabled.
+Include, where possible:
 
-Please include:
+- A clear description of the issue
+- Steps to reproduce it on a test site
+- Affected plugin, WordPress, PHP, and form-plugin versions
+- Expected and actual behaviour
+- Potential impact
+- A suggested fix, if you have one
 
-- A description of the vulnerability.
-- Steps to reproduce the issue.
-- Affected plugin and WordPress versions.
-- Potential security impact.
-- Suggested fixes, if available.
+Please allow time for the report to be reviewed and a fix prepared before public disclosure.
 
-Please do not publicly disclose sensitive vulnerability details before a fix is available.
+## Security approach
 
-## Security Practices
+WP Smart Form Protection is designed to:
 
-The project aims to follow WordPress security best practices, including:
+- validate honeypot values on the server;
+- avoid storing or outputting submitted honeypot values;
+- make no external requests;
+- set no cookies and perform no tracking;
+- create no database tables; and
+- fail safely when optional form integrations are absent or field data is malformed.
 
-- Input validation.
-- Data sanitization.
-- Output escaping.
-- Secure form processing.
-- Minimal external dependencies.
-
-## Disclaimer
-
-This plugin is currently in early development and has not undergone a formal security audit.
+The plugin has not undergone a formal third-party security audit. Site owners should keep WordPress, themes, and plugins updated, use strong administrator credentials, maintain backups, and test updates on staging.
