@@ -1,0 +1,59 @@
+name: Compatibility report
+description: Share whether the plugin worked with your WordPress setup
+title: "[Compatibility]: "
+labels: ["compatibility"]
+body:
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Worked as expected
+        - Worked with a workaround
+        - Did not work
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: WP Smart Form Protection version
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: wordpress-version
+    attributes:
+      label: WordPress version
+    validations:
+      required: true
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: Theme and version
+  - type: dropdown
+    id: form-type
+    attributes:
+      label: Form type tested
+      options:
+        - WordPress comments
+        - Contact Form 7
+        - Elementor Pro Forms
+    validations:
+      required: true
+  - type: input
+    id: form-plugin-version
+    attributes:
+      label: Form plugin and version
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: What you tested, including whether a normal submission and a honeypot-filled submission behaved as expected. Do not include private site data.
+    validations:
+      required: true

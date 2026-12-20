@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest an improvement or a new form integration
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the spam or form-protection problem you are facing.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain how you would like the plugin to behave.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other plugins, settings, or workarounds you have tried.
+  - type: dropdown
+    id: form-type
+    attributes:
+      label: Related form type
+      options:
+        - WordPress comments
+        - Contact Form 7
+        - Elementor Pro Forms
+        - WooCommerce
+        - Another form builder
+        - General plugin improvement
+    validations:
+      required: true
+  - type: textarea
+    id: privacy-impact
+    attributes:
+      label: Privacy or compatibility considerations
+      description: Note any external service, tracking, stored data, or compatibility concerns.

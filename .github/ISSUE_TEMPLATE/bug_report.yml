@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a reproducible problem with WP Smart Form Protection
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not include passwords, private keys, or other secrets.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Activate the plugin
+        2. Open a page with...
+        3. Submit the form...
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: WP Smart Form Protection version
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: wordpress-version
+    attributes:
+      label: WordPress version
+    validations:
+      required: true
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+    validations:
+      required: true
+  - type: dropdown
+    id: form-type
+    attributes:
+      label: Form type
+      options:
+        - WordPress comments
+        - Contact Form 7
+        - Elementor Pro Forms
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: form-plugin-version
+    attributes:
+      label: Form plugin and version
+      description: For example, Contact Form 7 6.0 or Elementor Pro 3.x. Leave blank for WordPress comments.
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Theme, relevant plugins, browser, screenshots, or error messages with private information removed.
