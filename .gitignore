@@ -46,3 +46,10 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+
+# Local development and release artifacts
+.DS_Store
+*.zip
+/vendor/
+/node_modules/
+.phpunit.result.cache
